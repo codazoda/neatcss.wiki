@@ -23,7 +23,7 @@ Here are the steps to update the *neat.html* file.
 Here are the steps to update the *gh-pages* branch for the demo site. *These are from memory and may need refinement.*
 
 - Checkout the *gh-pages* branch with `git checkout gh-pages`
-- Merge *master* into *gh-pages* with `git merge master`
+- Merge *master* into *gh-pages* with `git merge master --no-edit`
 - Copy the *neat.html* file over *index.html* with `cp neat.html index.html`
 - Commit the changes with something like `git commit -m 'Add cool feature'`
 - Push the changes back to github with `git push`
