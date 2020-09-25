@@ -10,8 +10,9 @@ The install instructions suggest downloading the latest version of the *neat.htm
 
 In order to do a release you'll need to do the following.
 
-- Update the *gh-pages* branch with the latest version
+- Update the download link in the *neat.html* file
 - Create a new release on Github for the *master* branch
+- Update the *gh-pages* branch with the latest version
 
 Here are the steps to update the *gh-pages* branch for the demo site. *These are from memory and may need refinement.*
 
