@@ -23,7 +23,8 @@ Here are the steps to update the *gh-pages* branch for the demo site. *These are
 
 Here are the steps to tag and release the *master* branch for the downloads links.
 
-- Tag the branch on github
+- Create an annotated tag for the release with something like `git tag -a v0.0.2 -m "v0.0.2" -m "Version 0.0.2 release of Neat."`
+- Push the tags to origin with `git push --tags`
 
 ## Ipsum for Screenshots
 
