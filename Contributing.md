@@ -14,6 +14,12 @@ In order to do a release you'll need to do the following.
 - Create a new release on Github for the *master* branch
 - Update the *gh-pages* branch with the latest version
 
+Here are the steps to update the *neat.html* file.
+
+- Edit the *neat.html* file and update the link, version, and date
+- Commit the change with `git commit -m "Update the version number, link, and date"`
+- Push the change with `git push`
+
 Here are the steps to update the *gh-pages* branch for the demo site. *These are from memory and may need refinement.*
 
 - Checkout the *gh-pages* branch with `git checkout gh-pages`
