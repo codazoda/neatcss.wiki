@@ -16,6 +16,7 @@ In order to do a release you'll need to do the following.
 
 Here are the steps to update the *neat.html* file.
 
+- Checkout the *master* branch with `git checkout master`
 - Edit the *neat.html* file and update the link, version, and date
 - Commit the change with `git commit -m "Update the version number, link, and date"`
 - Push the change with `git push`
@@ -30,6 +31,7 @@ Here are the steps to update the *gh-pages* branch for the demo site. *These are
 
 Here are the steps to tag and release the *master* branch for the downloads links.
 
+- Checkout the *master* branch with `git checkout master`
 - Create an annotated tag for the release with something like `git tag -a v0.0.2 -m "v0.0.2" -m "Version 0.0.2 release of Neat."`
 - Push the tags to origin with `git push --tags`
 
