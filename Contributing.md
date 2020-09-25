@@ -17,8 +17,8 @@ Here are the steps to update the *gh-pages* branch for the demo site. *These are
 
 - Checkout the *gh-pages* branch with `git checkout gh-pages`
 - Merge *master* into *gh-pages* with `git merge master`
-- Copy the *neat.html* file over to *index.html* with `cp neat.html index.html`
-- Commit the changes with something like `git commit -m 'Adds cool feature'`
+- Copy the *neat.html* file over *index.html* with `cp neat.html index.html`
+- Commit the changes with something like `git commit -m 'Add cool feature'`
 - Push the changes back to github with `git push`
 
 Here are the steps to tag and release the *master* branch for the downloads links.
